@@ -270,7 +270,7 @@
   {
     "id": "cc-master-010",
     "vocab": "Due Diligence",
-    "vocabThai": "การตรวจสอบอย่างรอบคอบก่อนตัดสินใจ",
+    "vocabThai": "การปฏิบัติการเพื่อพิสูจน์และรักษาหน้าที่นั้น",
     "alternativeMeanings": [],
     "meaning": "The company performed due diligence before selecting its cloud provider.",
     "domain": "Domain 1: Security Principles",
@@ -289,7 +289,7 @@
   {
     "id": "cc-master-011",
     "vocab": "Due Care",
-    "vocabThai": "การใช้ความระมัดระวังตามสมควร",
+    "vocabThai": "หน้าที่ความรับผิดชอบที่พึงกระทำ",
     "alternativeMeanings": [],
     "meaning": "The administrator exercised due care by promptly installing the security update.",
     "domain": "Domain 1: Security Principles",
@@ -365,7 +365,7 @@
   {
     "id": "cc-master-015",
     "vocab": "Framework",
-    "vocabThai": "โครงสร้างแนวทางปฏิบัติ",
+    "vocabThai": "กรอบแนวทาง",
     "alternativeMeanings": [],
     "meaning": "The organization adopted a cybersecurity framework to structure its risk program.",
     "domain": "Domain 1: Security Principles",
@@ -671,7 +671,7 @@
   {
     "id": "cc-master-031",
     "vocab": "Compensating Control",
-    "vocabThai": "มาตรการควบคุมทดแทนมาตรการหลัก",
+    "vocabThai": "มาตรการควบคุมทดแทน",
     "alternativeMeanings": [],
     "meaning": "A compensating control protected the legacy system until it could be upgraded.",
     "domain": "Domain 1: Security Principles",
@@ -766,7 +766,7 @@
   {
     "id": "cc-master-036",
     "vocab": "Non-repudiation",
-    "vocabThai": "การป้องกันไม่ให้ผู้เกี่ยวข้องปฏิเสธการกระทำ",
+    "vocabThai": "การป้องกันการปฏิเสธว่าได้กระทำ",
     "alternativeMeanings": [],
     "meaning": "A digital signature provides non-repudiation by linking a message to its signer.",
     "domain": "Domain 1: Security Principles",
@@ -918,7 +918,7 @@
   {
     "id": "cc-master-044",
     "vocab": "Oversight",
-    "vocabThai": "การกำกับดูแลจากเบื้องบน",
+    "vocabThai": "การกำกับดูแล",
     "alternativeMeanings": [],
     "meaning": "The board provides oversight of the organization’s cybersecurity program.",
     "domain": "Domain 1: Security Principles",
@@ -1070,7 +1070,7 @@
   {
     "id": "cc-master-052",
     "vocab": "Exfiltrate",
-    "vocabThai": "ลักลอบถ่ายโอนข้อมูลออกจากระบบ",
+    "vocabThai": "ลักลอบนำข้อมูลออกจากระบบ",
     "alternativeMeanings": [],
     "meaning": "The attackers tried to exfiltrate customer records from the compromised server.",
     "domain": "Domain 5: Security Operations and Incident Response",
@@ -1203,7 +1203,7 @@
   {
     "id": "cc-master-059",
     "vocab": "Compel",
-    "vocabThai": "บังคับด้วยกฎหมาย",
+    "vocabThai": "บังคับ / กดดันให้ทำ",
     "alternativeMeanings": [],
     "meaning": "The regulation can compel a company to report certain data breaches.",
     "domain": "Domain 1: Security Principles",
@@ -1298,7 +1298,7 @@
   {
     "id": "cc-master-064",
     "vocab": "DMZ (Demilitarized Zone)",
-    "vocabThai": "เขตเครือข่ายกึ่งกลางที่แยกบริการสาธารณะจากเครือข่ายภายใน",
+    "vocabThai": "เครือข่ายคั่นกลางระหว่างเครือข่ายสาธารณะกับเครือข่ายภายใน",
     "alternativeMeanings": [],
     "meaning": "The public web server sits in a demilitarized zone (DMZ), separate from the internal network.",
     "domain": "Domain 4: Networking and Cloud Security Concepts",
@@ -1317,7 +1317,7 @@
   {
     "id": "cc-master-065",
     "vocab": "Bastion Host / Jump Box",
-    "vocabThai": "เครื่องแม่ข่ายเสริมความปลอดภัยที่ใช้เป็นจุดผ่านเข้าเครือข่าย",
+    "vocabThai": "เครื่องแม่ข่ายจุดผ่านเข้าเครือข่ายอย่างปลอดภัย",
     "alternativeMeanings": [],
     "meaning": "Administrators connect through a bastion host before reaching protected servers.",
     "domain": "Domain 4: Networking and Cloud Security Concepts",
@@ -1336,7 +1336,7 @@
   {
     "id": "cc-master-066",
     "vocab": "Encapsulation",
-    "vocabThai": "การห่อหุ้มข้อมูลพร้อมส่วนควบคุมของแต่ละชั้นเครือข่าย",
+    "vocabThai": "การห่อหุ้มข้อมูล",
     "alternativeMeanings": [],
     "meaning": "Network encapsulation adds protocol information around data at each layer.",
     "domain": "Domain 4: Networking and Cloud Security Concepts",
@@ -1452,7 +1452,7 @@
   {
     "id": "cc-master-072",
     "vocab": "Zero-day",
-    "vocabThai": "ช่องโหว่ที่ยังไม่เป็นที่รู้จักหรือยังไม่มีแพตช์แก้ไข",
+    "vocabThai": "ช่องโหว่ที่ยังไม่มีแพตช์แก้ไข",
     "alternativeMeanings": [],
     "meaning": "The vendor rushed to patch a zero-day vulnerability in its software.",
     "domain": "Domain 5: Security Operations and Incident Response",
@@ -1604,7 +1604,7 @@
   {
     "id": "cc-master-080",
     "vocab": "Ciphertext",
-    "vocabThai": "ข้อมูลที่ถูกเข้ารหัสจนอ่านไม่รู้เรื่องหากไม่มีกุญแจ",
+    "vocabThai": "ข้อมูลที่เข้ารหัสแล้ว",
     "alternativeMeanings": [],
     "meaning": "Without the decryption key, the intercepted ciphertext was unreadable.",
     "domain": "Domain 1: Security Principles",
@@ -1889,7 +1889,7 @@
   {
     "id": "cc-master-096",
     "vocab": "Exploit",
-    "vocabThai": "โค้ดหรือวิธีการที่ใช้ประโยชน์จากช่องโหว่",
+    "vocabThai": "ใช้ประโยชน์จากช่องโหว่; ช่องโหว่ที่ถูกใช้โจมตี",
     "alternativeMeanings": [
       "ใช้ประโยชน์จากช่องโหว่ (คำกริยา)"
     ],
@@ -2309,7 +2309,7 @@
   {
     "id": "cc-master-118",
     "vocab": "Default Deny / Implicit Deny",
-    "vocabThai": "ปฏิเสธทุกอย่างเป็นค่าเริ่มต้นและอนุญาตเฉพาะที่กำหนด",
+    "vocabThai": "ปฏิเสธเป็นค่าเริ่มต้น",
     "alternativeMeanings": [],
     "meaning": "Under default deny, the firewall blocks all traffic unless a rule explicitly allows it.",
     "domain": "Domain 3: Identity and Access Management (IAM) Concepts",
@@ -2765,7 +2765,7 @@
   {
     "id": "cc-master-142",
     "vocab": "Multi-tenancy",
-    "vocabThai": "การให้ผู้ใช้หลายรายใช้โครงสร้างพื้นฐานร่วมกันโดยแยกข้อมูล",
+    "vocabThai": "การใช้โครงสร้างพื้นฐานร่วมกันโดยแยกข้อมูลผู้ใช้",
     "alternativeMeanings": [],
     "meaning": "The provider uses multi-tenancy to serve several customers on shared hardware while separating their data.",
     "domain": "Domain 1: Security Principles",
@@ -2784,7 +2784,7 @@
   {
     "id": "cc-master-143",
     "vocab": "TCP (Transmission Control Protocol)",
-    "vocabThai": "โพรโทคอลควบคุมการส่งข้อมูลที่เชื่อถือได้และเรียงลำดับ",
+    "vocabThai": "โพรโทคอลรับส่งข้อมูลที่เชื่อถือได้และเรียงลำดับ",
     "alternativeMeanings": [],
     "meaning": "The application uses Transmission Control Protocol (TCP) when reliable, ordered delivery is required.",
     "domain": "Domain 4: Networking and Cloud Security Concepts",
@@ -3278,7 +3278,7 @@
   {
     "id": "cc-master-169",
     "vocab": "Degaussing",
-    "vocabThai": "การลบข้อมูลจากสื่อแม่เหล็กด้วยสนามแม่เหล็กกำลังสูง",
+    "vocabThai": "การลบข้อมูลจากสื่อแม่เหล็กด้วยสนามแม่เหล็ก",
     "alternativeMeanings": [],
     "meaning": "The technician used degaussing to erase data from the retired magnetic tape.",
     "domain": "Domain 5: Security Operations and Incident Response",
@@ -3449,7 +3449,7 @@
   {
     "id": "cc-master-178",
     "vocab": "Zero Trust Architecture",
-    "vocabThai": "สถาปัตยกรรมที่ไม่เชื่อถือโดยปริยายและตรวจสอบทุกคำขอ",
+    "vocabThai": "สถาปัตยกรรมที่ตรวจสอบทุกคำขอและไม่เชื่อถือโดยปริยาย",
     "alternativeMeanings": [],
     "meaning": "A zero trust architecture verifies each request instead of trusting a device by default.",
     "domain": "Domain 4: Networking and Cloud Security Concepts",
@@ -3506,7 +3506,7 @@
   {
     "id": "cc-master-181",
     "vocab": "Model Drift",
-    "vocabThai": "การเปลี่ยนแปลงของข้อมูลหรือพฤติกรรมของโมเดลเมื่อเวลาผ่านไป",
+    "vocabThai": "การเปลี่ยนแปลงของโมเดลเมื่อเวลาผ่านไป",
     "alternativeMeanings": [],
     "meaning": "The team retrained the model after model drift reduced its detection accuracy.",
     "domain": "Domain 2: Security Governance",
@@ -3582,7 +3582,7 @@
   {
     "id": "cc-master-185",
     "vocab": "Data Sovereignty",
-    "vocabThai": "การอยู่ภายใต้กฎหมายของเขตอำนาจที่ข้อมูลถูกจัดเก็บ",
+    "vocabThai": "อำนาจอธิปไตยเหนือข้อมูล",
     "alternativeMeanings": [],
     "meaning": "The contract specifies where customer data is stored to meet data sovereignty requirements.",
     "domain": "Domain 4: Networking and Cloud Security Concepts",
@@ -3677,7 +3677,7 @@
   {
     "id": "cc-master-190",
     "vocab": "AI Supply Chain Risk",
-    "vocabThai": "ความเสี่ยงจากผู้ให้บริการและส่วนประกอบในห่วงโซ่อุปทาน AI",
+    "vocabThai": "ความเสี่ยงจากห่วงโซ่อุปทาน AI",
     "alternativeMeanings": [],
     "meaning": "The review assessed AI supply chain risk from third-party models and data sources.",
     "domain": "Domain 2: Security Governance",
@@ -3696,7 +3696,7 @@
   {
     "id": "cc-master-191",
     "vocab": "Containment",
-    "vocabThai": "กักกัน / การจำกัดขอบเขตเหตุการณ์เพื่อไม่ให้ลุกลาม",
+    "vocabThai": "การจำกัดเหตุการณ์ไม่ให้ลุกลาม",
     "alternativeMeanings": [],
     "meaning": "The response team began containment by isolating the infected laptop.",
     "domain": "Domain 5: Security Operations and Incident Response",
@@ -4000,7 +4000,7 @@
   {
     "id": "cc-study-008",
     "vocab": "Certain",
-    "vocabThai": "บาง / เฉพาะบางรายการ",
+    "vocabThai": "บาง / เฉพาะเจาะจง",
     "alternativeMeanings": [
       "แน่นอน (เมื่อหมายถึง sure)"
     ],
@@ -4061,7 +4061,7 @@
   {
     "id": "cc-study-011",
     "vocab": "Cause",
-    "vocabThai": "สาเหตุ",
+    "vocabThai": "สาเหตุ / ทำให้เกิด",
     "alternativeMeanings": [
       "ทำให้เกิด (คำกริยา)"
     ],
@@ -4500,7 +4500,7 @@
   {
     "id": "cc-study-037",
     "vocab": "Fault Tolerance / Tolerable",
-    "vocabThai": "ความทนทานต่อความขัดข้อง / อยู่ในระดับที่ยอมรับได้",
+    "vocabThai": "ความทนทานต่อความขัดข้อง / ยอมรับได้",
     "alternativeMeanings": [],
     "meaning": "Fault tolerance kept the service online, and the brief delay remained tolerable.",
     "domain": "Domain 4: Networking and Cloud Security Concepts",
@@ -4939,7 +4939,7 @@
   {
     "id": "cc-oct-20261003-010",
     "vocab": "System Hardening",
-    "vocabThai": "การตั้งค่าระบบเพื่อลดช่องทางและความเสี่ยงในการโจมตี",
+    "vocabThai": "การปรับระบบให้ปลอดภัยขึ้น",
     "alternativeMeanings": [],
     "meaning": "System hardening disabled unused services and removed default accounts.",
     "domain": "Domain 5: Security Operations and Incident Response",
@@ -6645,7 +6645,7 @@
   {
     "id": "cc-review-022",
     "vocab": "Measure",
-    "vocabThai": "มาตรการ / วัดหรือประเมิน (คำกริยา)",
+    "vocabThai": "วัด (คำกริยา) / มาตรการหรือการวัด (คำนาม)",
     "alternativeMeanings": [],
     "meaning": "The team adopted a new measure to reduce unauthorized access.",
     "domain": "Exam Logic",
@@ -7510,7 +7510,7 @@
   {
     "id": "cc-add-20261028-031",
     "vocab": "Attribute",
-    "vocabThai": "ระบุว่าเกิดจาก / เชื่อมโยงผู้กระทำ",
+    "vocabThai": "คุณลักษณะ / ระบุว่าเกิดจาก",
     "alternativeMeanings": [
       "คุณลักษณะหรือคุณสมบัติ (คำนาม)"
     ],
@@ -7863,7 +7863,7 @@
   {
     "id": "cc-add-20261028-049",
     "vocab": "Provision",
-    "vocabThai": "ข้อกำหนดในสัญญา / จัดเตรียมบัญชีหรือทรัพยากร",
+    "vocabThai": "ข้อกำหนด / การจัดเตรียม",
     "alternativeMeanings": [],
     "meaning": "The contract includes a provision requiring prompt breach notification.",
     "domain": "Domain 3: Identity and Access Management (IAM) Concepts",
@@ -7901,7 +7901,7 @@
   {
     "id": "cc-vocab-20261119-001",
     "vocab": "Critical Infrastructure",
-    "vocabThai": "โครงสร้างพื้นฐานสำคัญที่จำเป็นต่อการดำเนินงานของสังคมและประเทศ",
+    "vocabThai": "โครงสร้างพื้นฐานสำคัญ",
     "alternativeMeanings": [],
     "meaning": "Hospitals and power grids are part of the nation's critical infrastructure.",
     "domain": "Exam Logic",
@@ -7977,7 +7977,7 @@
   {
     "id": "cc-vocab-20261119-005",
     "vocab": "Manipulation",
-    "vocabThai": "การบิดเบือนหรือควบคุมข้อมูลหรือบุคคลเพื่อให้เกิดผลตามต้องการ",
+    "vocabThai": "การบิดเบือน / การควบคุม",
     "alternativeMeanings": [],
     "meaning": "The analyst detected manipulation of the transaction records.",
     "domain": "Exam Logic",
@@ -8017,7 +8017,7 @@
   {
     "id": "cc-vocab-20261119-007",
     "vocab": "Destination",
-    "vocabThai": "ปลายทาง / จุดที่ข้อมูลหรือสิ่งใดสิ่งหนึ่งถูกส่งไป",
+    "vocabThai": "ปลายทาง",
     "alternativeMeanings": [],
     "meaning": "The firewall blocked traffic to an unknown destination.",
     "domain": "Exam Logic",
@@ -8036,7 +8036,7 @@
   {
     "id": "cc-vocab-20261119-008",
     "vocab": "Perspective",
-    "vocabThai": "มุมมอง / วิธีที่บุคคลพิจารณาหรือเข้าใจเรื่องหนึ่ง",
+    "vocabThai": "มุมมอง",
     "alternativeMeanings": [],
     "meaning": "From a risk perspective, the exposed service needs review.",
     "domain": "Exam Logic",
@@ -8171,7 +8171,7 @@
   {
     "id": "cc-vocab-20261119-015",
     "vocab": "Visibility",
-    "vocabThai": "การมองเห็นหรือการรับรู้สถานะ / ความสามารถในการติดตามสิ่งที่เกิดขึ้น",
+    "vocabThai": "การมองเห็น / การรับรู้สถานะ",
     "alternativeMeanings": [],
     "meaning": "Centralized logging gives the team visibility into account activity.",
     "domain": "Exam Logic",
@@ -8190,7 +8190,7 @@
   {
     "id": "cc-vocab-20261119-016",
     "vocab": "Spoliation",
-    "vocabThai": "การทำลาย ซ่อน หรือเปลี่ยนแปลงพยานหลักฐานที่เกี่ยวข้องกับการตรวจสอบหรือคดี",
+    "vocabThai": "การทำลายหรือเปลี่ยนแปลงพยานหลักฐาน",
     "alternativeMeanings": [],
     "meaning": "The company preserved the logs to prevent evidence spoliation.",
     "domain": "Exam Logic",
@@ -8285,7 +8285,7 @@
   {
     "id": "cc-vocab-20261119-021",
     "vocab": "Independently",
-    "vocabThai": "อย่างเป็นอิสระ / ด้วยตนเองโดยไม่พึ่งพาหรืออยู่ภายใต้การควบคุมของผู้อื่น",
+    "vocabThai": "อย่างเป็นอิสระ / ด้วยตนเอง",
     "alternativeMeanings": [],
     "meaning": "The auditor independently verified the backup results.",
     "domain": "Exam Logic",
@@ -8325,7 +8325,7 @@
   {
     "id": "cc-vocab-20261119-023",
     "vocab": "Clearance",
-    "vocabThai": "การอนุญาตหรือระดับสิทธิ์ให้เข้าถึงข้อมูลหรือพื้นที่ที่จำกัด",
+    "vocabThai": "การอนุมัติสิทธิ์เข้าถึงข้อมูลลับ",
     "alternativeMeanings": [
       "การตรวจสอบเพื่ออนุญาตให้เข้าถึง"
     ],
@@ -8346,7 +8346,7 @@
   {
     "id": "cc-vocab-20261119-024",
     "vocab": "Dense",
-    "vocabThai": "หนาแน่น / มีสิ่งต่าง ๆ อยู่รวมกันมากในพื้นที่จำกัด",
+    "vocabThai": "หนาแน่น",
     "alternativeMeanings": [],
     "meaning": "The report contains dense technical information.",
     "domain": "Exam Logic",
@@ -8365,7 +8365,7 @@
   {
     "id": "cc-vocab-20261119-025",
     "vocab": "Institution",
-    "vocabThai": "สถาบันหรือองค์กรที่จัดตั้งขึ้นเพื่อทำหน้าที่หรือให้บริการอย่างเป็นระบบ",
+    "vocabThai": "สถาบัน / องค์กร",
     "alternativeMeanings": [],
     "meaning": "The financial institution requires multifactor authentication.",
     "domain": "Exam Logic",
@@ -8384,7 +8384,7 @@
   {
     "id": "cc-vocab-20261119-026",
     "vocab": "Retained",
-    "vocabThai": "เก็บไว้ / คงไว้ (รูปอดีตหรือ past participle ของ retain)",
+    "vocabThai": "เก็บรักษาไว้",
     "alternativeMeanings": [
       "คงไว้ / รักษาไว้"
     ],
@@ -8405,7 +8405,7 @@
   {
     "id": "cc-vocab-20261119-027",
     "vocab": "Violated",
-    "vocabThai": "ละเมิด / ฝ่าฝืน (รูปอดีตหรือ past participle ของ violate)",
+    "vocabThai": "ละเมิด / ฝ่าฝืน",
     "alternativeMeanings": [],
     "meaning": "The review found that the account violated the access policy.",
     "domain": "Exam Logic",
@@ -8424,7 +8424,7 @@
   {
     "id": "cc-vocab-20261119-028",
     "vocab": "Sanitization",
-    "vocabThai": "การลบหรือทำให้ข้อมูลที่อ่อนไหวไม่สามารถกู้คืนหรือเปิดเผยได้",
+    "vocabThai": "การลบข้อมูลอย่างปลอดภัย",
     "alternativeMeanings": [],
     "meaning": "Proper media sanitization protects data before equipment is reused.",
     "domain": "Exam Logic",
@@ -8443,7 +8443,7 @@
   {
     "id": "cc-vocab-20261119-029",
     "vocab": "Executive",
-    "vocabThai": "ผู้บริหารระดับสูง / เกี่ยวข้องกับการบริหารระดับสูง",
+    "vocabThai": "ผู้บริหารระดับสูง",
     "alternativeMeanings": [
       "ฝ่ายบริหาร"
     ],
@@ -8464,7 +8464,7 @@
   {
     "id": "cc-vocab-20261119-030",
     "vocab": "Insists",
-    "vocabThai": "ยืนยันอย่างหนักแน่น / ยืนกราน (รูปกริยาที่ใช้กับประธานเอกพจน์)",
+    "vocabThai": "ยืนยัน / ยืนกราน",
     "alternativeMeanings": [
       "ยืนกราน"
     ],
@@ -8485,7 +8485,7 @@
   {
     "id": "cc-vocab-20261119-031",
     "vocab": "Regard",
-    "vocabThai": "ถือว่า / พิจารณาว่า; ความเคารพหรือความใส่ใจ (ขึ้นกับบริบท)",
+    "vocabThai": "ถือว่า / เกี่ยวกับ",
     "alternativeMeanings": [
       "เกี่ยวกับ (ในวลี with regard to)",
       "ความเคารพ"
@@ -8507,7 +8507,7 @@
   {
     "id": "cc-vocab-20261119-032",
     "vocab": "Consists",
-    "vocabThai": "ประกอบด้วย (รูปกริยาของ consist ที่ใช้กับประธานเอกพจน์)",
+    "vocabThai": "ประกอบด้วย",
     "alternativeMeanings": [],
     "meaning": "The response team consists of specialists from several departments.",
     "domain": "Exam Logic",
@@ -8526,7 +8526,7 @@
   {
     "id": "cc-vocab-20261119-033",
     "vocab": "Engagement",
-    "vocabThai": "การมีส่วนร่วม / การเข้ามามีบทบาท; การว่าจ้างหรือข้อตกลงในการทำงาน",
+    "vocabThai": "การมีส่วนร่วม / การว่าจ้าง",
     "alternativeMeanings": [
       "การว่าจ้าง / การรับงาน"
     ],
@@ -8547,7 +8547,7 @@
   {
     "id": "cc-vocab-20261119-034",
     "vocab": "Reputation",
-    "vocabThai": "ชื่อเสียง / ความคิดเห็นโดยรวมที่ผู้อื่นมีต่อบุคคลหรือองค์กร",
+    "vocabThai": "ชื่อเสียง",
     "alternativeMeanings": [],
     "meaning": "A data breach can damage the company's reputation.",
     "domain": "Exam Logic",
@@ -8611,7 +8611,7 @@
   {
     "id": "cc-vocab-20261119-037",
     "vocab": "Resolve",
-    "vocabThai": "แก้ไขหรือจัดการปัญหาให้คลี่คลาย; ตัดสินใจอย่างแน่วแน่",
+    "vocabThai": "แก้ไข / หาข้อยุติ",
     "alternativeMeanings": [
       "ตัดสินใจแน่วแน่"
     ],
@@ -8713,7 +8713,7 @@
   {
     "id": "cc-vocab-20261119-042",
     "vocab": "Deceit",
-    "vocabThai": "การหลอกลวงโดยเจตนา / การปกปิดความจริงเพื่อให้ผู้อื่นเข้าใจผิด",
+    "vocabThai": "การหลอกลวง",
     "alternativeMeanings": [],
     "meaning": "The message used deceit to persuade employees to reveal credentials.",
     "domain": "Exam Logic",
@@ -8855,7 +8855,7 @@
   {
     "id": "cc-vocab-20261119-049",
     "vocab": "Either",
-    "vocabThai": "อย่างใดอย่างหนึ่งในสองสิ่ง / ไม่ว่าจะเป็นสิ่งใดสิ่งหนึ่งจากสองอย่าง",
+    "vocabThai": "อย่างใดอย่างหนึ่ง (จากสองอย่าง)",
     "alternativeMeanings": [],
     "meaning": "Either the system administrator or the security lead can approve the request.",
     "domain": "Exam Logic",
@@ -8874,7 +8874,7 @@
   {
     "id": "cc-vocab-20261119-050",
     "vocab": "Insights",
-    "vocabThai": "ข้อมูลเชิงลึก / ความเข้าใจที่ได้จากการวิเคราะห์ข้อมูลหรือสถานการณ์",
+    "vocabThai": "ข้อมูลเชิงลึก",
     "alternativeMeanings": [],
     "meaning": "The access report provided insights into unusual login patterns.",
     "domain": "Exam Logic",
@@ -8912,7 +8912,7 @@
   {
     "id": "cc-vocab-20261119-052",
     "vocab": "Intermediary",
-    "vocabThai": "ตัวกลาง / บุคคลหรือองค์กรที่ทำหน้าที่เชื่อมระหว่างสองฝ่าย",
+    "vocabThai": "ตัวกลาง",
     "alternativeMeanings": [
       "คนกลาง"
     ],
@@ -8933,7 +8933,7 @@
   {
     "id": "cc-vocab-20261119-053",
     "vocab": "Lure",
-    "vocabThai": "ล่อหรือชักจูงให้เข้าไปในสถานการณ์หนึ่ง; สิ่งล่อใจ",
+    "vocabThai": "ล่อ / สิ่งล่อใจ",
     "alternativeMeanings": [
       "เหยื่อล่อ"
     ],
@@ -8975,7 +8975,7 @@
   {
     "id": "cc-vocab-20261119-055",
     "vocab": "Hypothesis",
-    "vocabThai": "สมมติฐาน / ข้อเสนอหรือคำอธิบายเบื้องต้นที่ต้องตรวจสอบ",
+    "vocabThai": "สมมติฐาน",
     "alternativeMeanings": [],
     "meaning": "The team tested the hypothesis that a stolen account caused the incident.",
     "domain": "Exam Logic",
@@ -9057,7 +9057,7 @@
   {
     "id": "cc-vocab-20261119-059",
     "vocab": "Masking",
-    "vocabThai": "การปกปิดหรือแทนค่าข้อมูลบางส่วนเพื่อไม่ให้เห็นข้อมูลจริง",
+    "vocabThai": "การปกปิดข้อมูล",
     "alternativeMeanings": [
       "การปิดบัง"
     ],
