@@ -4595,8 +4595,10 @@
   {
     "id": "cc-study-044",
     "vocab": "Suffers",
-    "vocabThai": "ได้รับผลกระทบหรือประสบปัญหา",
-    "alternativeMeanings": [],
+    "vocabThai": "ประสบ / พบเจอ",
+    "alternativeMeanings": [
+      "ได้รับผลกระทบหรือประสบปัญหา"
+    ],
     "meaning": "The service suffers an outage whenever its only power supply fails.",
     "domain": "Domain 5: Security Operations and Incident Response",
     "pattern": "System suffers outage; organization suffers loss",
@@ -5260,8 +5262,11 @@
   {
     "id": "cc-oct-20261003-027",
     "vocab": "Declare",
-    "vocabThai": "ประกาศ / ระบุอย่างเป็นทางการ",
-    "alternativeMeanings": [],
+    "vocabThai": "ประกาศ",
+    "alternativeMeanings": [
+      "ประกาศ / ระบุอย่างเป็นทางการ",
+      "ระบุอย่างเป็นทางการ"
+    ],
     "meaning": "The organization declared an incident after confirming unauthorized access.",
     "domain": "Domain 2: Security Governance",
     "pattern": "Meaning cue: ประกาศ; แถลง; ระบุอย่างเป็นทางการ. Interpret Declare in context.",
@@ -7701,8 +7706,11 @@
   {
     "id": "cc-add-20261028-041",
     "vocab": "Violate",
-    "vocabThai": "ละเมิด / ฝ่าฝืน",
-    "alternativeMeanings": [],
+    "vocabThai": "ละเมิด",
+    "alternativeMeanings": [
+      "ละเมิด / ฝ่าฝืน",
+      "ฝ่าฝืนกฎหรือข้อกำหนด"
+    ],
     "meaning": "Sharing a coworker’s password may violate the company’s security policy.",
     "domain": "Domain 2: Security Governance",
     "pattern": "Violate policy; violate privacy",
@@ -8558,8 +8566,11 @@
   {
     "id": "cc-vocab-20261119-035",
     "vocab": "Vital",
-    "vocabThai": "จำเป็นอย่างยิ่ง / สำคัญต่อการดำรงอยู่หรือความสำเร็จ",
-    "alternativeMeanings": [],
+    "vocabThai": "สำคัญ",
+    "alternativeMeanings": [
+      "จำเป็นอย่างยิ่ง / สำคัญต่อการดำรงอยู่หรือความสำเร็จ",
+      "จำเป็นอย่างยิ่งต่อการดำรงอยู่หรือความสำเร็จ"
+    ],
     "meaning": "Accurate logs are vital to an effective investigation.",
     "domain": "Exam Logic",
     "pattern": "Vital information; vital to success",
@@ -8577,9 +8588,11 @@
   {
     "id": "cc-vocab-20261119-036",
     "vocab": "Advisory",
-    "vocabThai": "คำแนะนำหรือประกาศเตือนให้ทราบ; ซึ่งเป็นการให้คำแนะนำ",
+    "vocabThai": "คำแนะนำ",
     "alternativeMeanings": [
-      "คำเตือน / ประกาศแจ้งเตือน"
+      "คำเตือน / ประกาศแจ้งเตือน",
+      "คำแนะนำหรือประกาศเตือนให้ทราบ; ซึ่งเป็นการให้คำแนะนำ",
+      "ประกาศเตือนหรือคำแนะนำให้ทราบ"
     ],
     "meaning": "The agency issued an advisory about the newly discovered vulnerability.",
     "domain": "Exam Logic",
@@ -8799,8 +8812,11 @@
   {
     "id": "cc-vocab-20261119-047",
     "vocab": "Mimic",
-    "vocabThai": "เลียนแบบ / ทำให้คล้ายกับต้นแบบ",
-    "alternativeMeanings": [],
+    "vocabThai": "เลียนแบบ",
+    "alternativeMeanings": [
+      "เลียนแบบ / ทำให้คล้ายกับต้นแบบ",
+      "ทำให้คล้ายกับต้นแบบ"
+    ],
     "meaning": "The test account mimics the permissions of a standard user.",
     "domain": "Exam Logic",
     "pattern": "Mimic behavior; mimic a process",
@@ -9252,7 +9268,7 @@
   {
     "id": "cc-vocab-20261208-011",
     "vocab": "FaaS",
-    "vocabThai": "การให้บริการรันฟังก์ชันบนคลาวด์เมื่อเกิดเหตุการณ์ โดยผู้ให้บริการจัดการโครงสร้างพื้นฐาน; มักเรียกแนวทาง serverless",
+    "vocabThai": "FaaS (Function as a Service / Serverless): รันโค้ดเฉพาะเมื่อเกิด Event โดยไม่ต้องจัดการ Server เอง คิดค่าบริการตามเวลาประมวลผลโค้ด (เช่น AWS Lambda, Azure Functions)",
     "alternativeMeanings": [
       "Function as a Service",
       "Serverless computing"
@@ -9670,9 +9686,10 @@
   {
     "id": "cc-vocab-20261208-032",
     "vocab": "Fraudster",
-    "vocabThai": "ผู้ฉ้อโกง / บุคคลที่หลอกลวงเพื่อให้ได้ทรัพย์สินหรือประโยชน์",
+    "vocabThai": "นักต้มตุ๋น",
     "alternativeMeanings": [
-      "นักต้มตุ๋น"
+      "นักต้มตุ๋น",
+      "ผู้ฉ้อโกง / บุคคลที่หลอกลวงเพื่อให้ได้ทรัพย์สินหรือประโยชน์"
     ],
     "meaning": "The fraudster sent a fake invoice to the finance department.",
     "domain": "Exam Logic",
@@ -9710,9 +9727,10 @@
   {
     "id": "cc-vocab-20261208-034",
     "vocab": "Interactive",
-    "vocabThai": "โต้ตอบได้ / มีการตอบสนองระหว่างผู้ใช้กับระบบหรือระหว่างบุคคล",
+    "vocabThai": "เชิงตอบโต้",
     "alternativeMeanings": [
-      "มีปฏิสัมพันธ์"
+      "มีปฏิสัมพันธ์",
+      "โต้ตอบได้ / มีการตอบสนองระหว่างผู้ใช้กับระบบหรือระหว่างบุคคล"
     ],
     "meaning": "The training includes an interactive exercise on data handling.",
     "domain": "Exam Logic",
@@ -9794,9 +9812,10 @@
   {
     "id": "cc-vocab-20261208-038",
     "vocab": "Adherence",
-    "vocabThai": "การยึดถือหรือปฏิบัติตามกฎ ข้อกำหนด หรือแนวทาง",
+    "vocabThai": "การปฏิบัติตาม",
     "alternativeMeanings": [
-      "การปฏิบัติตาม"
+      "การปฏิบัติตาม",
+      "การยึดถือหรือปฏิบัติตามกฎ ข้อกำหนด หรือแนวทาง"
     ],
     "meaning": "Regular reviews help ensure adherence to the security policy.",
     "domain": "Exam Logic",
@@ -9836,9 +9855,11 @@
   {
     "id": "cc-vocab-20261208-040",
     "vocab": "Assurance",
-    "vocabThai": "ความเชื่อมั่นหรือการให้หลักฐานยืนยันว่าข้อกำหนดได้รับการปฏิบัติ",
+    "vocabThai": "การรับประกัน / ความเชื่อมั่น",
     "alternativeMeanings": [
-      "การรับประกัน (ในบริบทการรับรองหรือสัญญา)"
+      "การรับประกัน (ในบริบทการรับรองหรือสัญญา)",
+      "ความเชื่อมั่นหรือการให้หลักฐานยืนยันว่าข้อกำหนดได้รับการปฏิบัติ",
+      "การให้หลักฐานยืนยันว่าข้อกำหนดได้รับการปฏิบัติ"
     ],
     "meaning": "The assessment provides assurance that key controls are operating.",
     "domain": "Exam Logic",
@@ -9857,9 +9878,11 @@
   {
     "id": "cc-vocab-20261208-041",
     "vocab": "Duration",
-    "vocabThai": "ระยะเวลาที่เหตุการณ์หรือกิจกรรมดำเนินอยู่",
+    "vocabThai": "ระยะเวลา",
     "alternativeMeanings": [
-      "ช่วงเวลา"
+      "ช่วงเวลา",
+      "ระยะเวลาที่เหตุการณ์หรือกิจกรรมดำเนินอยู่",
+      "ช่วงเวลาที่เหตุการณ์หรือกิจกรรมดำเนินอยู่"
     ],
     "meaning": "The system records the duration of each maintenance window.",
     "domain": "Exam Logic",
@@ -9878,9 +9901,11 @@
   {
     "id": "cc-vocab-20261208-042",
     "vocab": "Permanent",
-    "vocabThai": "ถาวร / คงอยู่ต่อไปโดยไม่มีกำหนดสิ้นสุด",
+    "vocabThai": "ถาวร",
     "alternativeMeanings": [
-      "ถาวร"
+      "ถาวร",
+      "ถาวร / คงอยู่ต่อไปโดยไม่มีกำหนดสิ้นสุด",
+      "คงอยู่ต่อไปโดยไม่มีกำหนดสิ้นสุด"
     ],
     "meaning": "The administrator removed the permanent access after the project ended.",
     "domain": "Exam Logic",
@@ -9899,9 +9924,11 @@
   {
     "id": "cc-vocab-20261208-043",
     "vocab": "Contractor",
-    "vocabThai": "ผู้รับจ้างหรือผู้รับเหมาที่ทำงานตามสัญญาให้แก่องค์กร",
+    "vocabThai": "ผู้รับเหมา",
     "alternativeMeanings": [
-      "ผู้รับเหมา"
+      "ผู้รับเหมา",
+      "ผู้รับจ้างหรือผู้รับเหมาที่ทำงานตามสัญญาให้แก่องค์กร",
+      "ผู้รับจ้างที่ทำงานตามสัญญาให้แก่องค์กร"
     ],
     "meaning": "The contractor received temporary access for the project.",
     "domain": "Exam Logic",
@@ -9920,9 +9947,11 @@
   {
     "id": "cc-vocab-20261208-044",
     "vocab": "Sophisticated",
-    "vocabThai": "ซับซ้อนหรือพัฒนาสูง; มีความรู้และทักษะมาก",
+    "vocabThai": "ช่ำชอง / ซับซ้อน (ขึ้นกับบริบท)",
     "alternativeMeanings": [
-      "ช่ำชอง / มีความเชี่ยวชาญสูง"
+      "ช่ำชอง / มีความเชี่ยวชาญสูง",
+      "ซับซ้อนหรือพัฒนาสูง; มีความรู้และทักษะมาก",
+      "พัฒนาสูง; มีความรู้และทักษะมาก"
     ],
     "meaning": "The investigation identified a sophisticated phishing campaign.",
     "domain": "Exam Logic",
@@ -9941,9 +9970,11 @@
   {
     "id": "cc-vocab-20261208-045",
     "vocab": "Portable",
-    "vocabThai": "พกพาหรือเคลื่อนย้ายได้",
+    "vocabThai": "พกพาได้ / เคลื่อนย้ายได้",
     "alternativeMeanings": [
-      "เคลื่อนย้ายได้"
+      "เคลื่อนย้ายได้",
+      "พกพาหรือเคลื่อนย้ายได้",
+      "อุปกรณ์ที่สามารถพกพาหรือเคลื่อนย้ายได้"
     ],
     "meaning": "Employees must encrypt portable devices that store company data.",
     "domain": "Exam Logic",
@@ -9962,9 +9993,11 @@
   {
     "id": "cc-vocab-20261208-046",
     "vocab": "Constrain",
-    "vocabThai": "จำกัดหรือควบคุมไม่ให้เกินขอบเขต",
+    "vocabThai": "จำกัด",
     "alternativeMeanings": [
-      "จำกัด"
+      "จำกัด",
+      "จำกัดหรือควบคุมไม่ให้เกินขอบเขต",
+      "ควบคุมไม่ให้เกินขอบเขต"
     ],
     "meaning": "Network rules constrain access to approved services.",
     "domain": "Exam Logic",
@@ -9983,9 +10016,11 @@
   {
     "id": "cc-vocab-20261208-047",
     "vocab": "Appliance",
-    "vocabThai": "อุปกรณ์หรือเครื่องใช้ที่ออกแบบมาเพื่อทำหน้าที่เฉพาะ",
+    "vocabThai": "เครื่องใช้ไฟฟ้า / อุปกรณ์เฉพาะทาง",
     "alternativeMeanings": [
-      "เครื่องใช้ไฟฟ้า"
+      "เครื่องใช้ไฟฟ้า",
+      "อุปกรณ์หรือเครื่องใช้ที่ออกแบบมาเพื่อทำหน้าที่เฉพาะ",
+      "อุปกรณ์ที่ออกแบบมาเพื่อทำหน้าที่เฉพาะ"
     ],
     "meaning": "The network appliance filters traffic between the two segments.",
     "domain": "Exam Logic",
@@ -10004,9 +10039,11 @@
   {
     "id": "cc-vocab-20261208-048",
     "vocab": "Emphasize",
-    "vocabThai": "เน้น / ย้ำให้เห็นความสำคัญ",
+    "vocabThai": "เน้น / เน้นย้ำ / มุ่งเน้น",
     "alternativeMeanings": [
-      "มุ่งเน้น"
+      "มุ่งเน้น",
+      "เน้น / ย้ำให้เห็นความสำคัญ",
+      "ย้ำให้เห็นความสำคัญ"
     ],
     "meaning": "The policy emphasizes the need to report suspected incidents promptly.",
     "domain": "Exam Logic",
@@ -10025,9 +10062,11 @@
   {
     "id": "cc-vocab-20261208-049",
     "vocab": "Frequently",
-    "vocabThai": "บ่อยครั้ง / เกิดขึ้นถี่หรือหลายครั้ง",
+    "vocabThai": "บ่อย / ถี่",
     "alternativeMeanings": [
-      "ถี่"
+      "ถี่",
+      "บ่อยครั้ง / เกิดขึ้นถี่หรือหลายครั้ง",
+      "เกิดขึ้นหลายครั้ง"
     ],
     "meaning": "Frequently changing passwords alone does not replace multifactor authentication.",
     "domain": "Exam Logic",
@@ -10046,8 +10085,11 @@
   {
     "id": "cc-vocab-20261208-050",
     "vocab": "Transparency",
-    "vocabThai": "ความโปร่งใส / การเปิดเผยข้อมูลและกระบวนการอย่างชัดเจน",
-    "alternativeMeanings": [],
+    "vocabThai": "ความโปร่งใส",
+    "alternativeMeanings": [
+      "ความโปร่งใส / การเปิดเผยข้อมูลและกระบวนการอย่างชัดเจน",
+      "การเปิดเผยข้อมูลและกระบวนการอย่างชัดเจน"
+    ],
     "meaning": "Transparency about the incident helped maintain customer trust.",
     "domain": "Exam Logic",
     "pattern": "Operational transparency; transparency report",
@@ -10065,9 +10107,11 @@
   {
     "id": "cc-vocab-20261208-051",
     "vocab": "Distinction",
-    "vocabThai": "ความแตกต่างหรือข้อแยกแยะระหว่างสิ่งสองอย่างขึ้นไป",
+    "vocabThai": "ความแตกต่าง",
     "alternativeMeanings": [
-      "เกียรตินิยม"
+      "เกียรตินิยม",
+      "ความแตกต่างหรือข้อแยกแยะระหว่างสิ่งสองอย่างขึ้นไป",
+      "ข้อแยกแยะระหว่างสิ่งสองอย่างขึ้นไป"
     ],
     "meaning": "The policy makes a distinction between public and confidential data.",
     "domain": "Exam Logic",
@@ -10086,8 +10130,11 @@
   {
     "id": "cc-vocab-20261208-052",
     "vocab": "Evacuate",
-    "vocabThai": "อพยพ / เคลื่อนย้ายคนออกจากสถานที่อันตราย",
-    "alternativeMeanings": [],
+    "vocabThai": "อพยพ",
+    "alternativeMeanings": [
+      "อพยพ / เคลื่อนย้ายคนออกจากสถานที่อันตราย",
+      "เคลื่อนย้ายคนออกจากสถานที่อันตราย"
+    ],
     "meaning": "Staff were told to evacuate the building after the alarm sounded.",
     "domain": "Exam Logic",
     "pattern": "Evacuate a building; evacuate safely",
