@@ -766,7 +766,7 @@
   {
     "id": "cc-master-036",
     "vocab": "Non-repudiation",
-    "vocabThai": "การป้องกันการปฏิเสธว่าได้กระทำ",
+    "vocabThai": "การป้องกันการปฏิเสธว่าเป็นผู้กระทำ",
     "alternativeMeanings": [],
     "meaning": "A digital signature provides non-repudiation by linking a message to its signer.",
     "domain": "Domain 1: Security Principles",
@@ -1889,7 +1889,7 @@
   {
     "id": "cc-master-096",
     "vocab": "Exploit",
-    "vocabThai": "ใช้ประโยชน์จากช่องโหว่; ช่องโหว่ที่ถูกใช้โจมตี",
+    "vocabThai": "วิธีใช้ประโยชน์จากช่องโหว่ / โค้ดโจมตี",
     "alternativeMeanings": [
       "ใช้ประโยชน์จากช่องโหว่ (คำกริยา)"
     ],
@@ -3582,7 +3582,7 @@
   {
     "id": "cc-master-185",
     "vocab": "Data Sovereignty",
-    "vocabThai": "อำนาจอธิปไตยเหนือข้อมูล",
+    "vocabThai": "อยู่ภายใต้กฎหมายของประเทศที่จัดเก็บข้อมูล",
     "alternativeMeanings": [],
     "meaning": "The contract specifies where customer data is stored to meet data sovereignty requirements.",
     "domain": "Domain 4: Networking and Cloud Security Concepts",
@@ -8325,7 +8325,7 @@
   {
     "id": "cc-vocab-20261119-023",
     "vocab": "Clearance",
-    "vocabThai": "การอนุมัติสิทธิ์เข้าถึงข้อมูลลับ",
+    "vocabThai": "การอนุมัติ / ระดับสิทธิ์เข้าถึงข้อมูลลับ",
     "alternativeMeanings": [
       "การตรวจสอบเพื่ออนุญาตให้เข้าถึง"
     ],
